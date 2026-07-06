@@ -1,0 +1,10 @@
+google-genai
+openai
+gradio
+pillow
+requests
+sounddevice
+soundfile
+faster-whisper
+piper-tts
+onnxruntime

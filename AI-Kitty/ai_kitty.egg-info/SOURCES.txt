@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+ai_kitty/__init__.py
+ai_kitty/ai.py
+ai_kitty/ui.py
+ai_kitty/voice.py
+ai_kitty.egg-info/PKG-INFO
+ai_kitty.egg-info/SOURCES.txt
+ai_kitty.egg-info/dependency_links.txt
+ai_kitty.egg-info/requires.txt
+ai_kitty.egg-info/top_level.txt
